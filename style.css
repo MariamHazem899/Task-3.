@@ -1,0 +1,409 @@
+
+/* =========================
+   General Style
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #171717;
+}
+
+button,
+a {
+    font-family: inherit;
+}
+
+
+/* =========================
+   Featured Section
+========================= */
+
+.featured-section {
+    width: 100%;
+    padding: 50px 25px;
+}
+
+.featured-container {
+    max-width: 1120px;
+    margin: auto;
+}
+
+
+/* =========================
+   Section Header
+========================= */
+
+.featured-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header-content h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #171717;
+    margin-bottom: 7px;
+}
+
+.header-content p {
+    font-size: 13px;
+    color: #888888;
+}
+
+.view-all {
+    text-decoration: none;
+    color: #171717;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.view-all i {
+    font-size: 10px;
+    margin-left: 5px;
+}
+
+.view-all:hover {
+    color: #f05a42;
+}
+
+
+/* =========================
+   Products Container
+========================= */
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px 20px;
+}
+
+
+/* =========================
+   Product Card
+========================= */
+
+.product-card {
+    width: calc((100% - 60px) / 4);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+
+/* =========================
+   Product Image
+========================= */
+
+.product-image {
+    width: 100%;
+    height: 210px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #f1f1f1;
+    margin-bottom: 12px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* Image Hover */
+
+.product-card:hover .product-image img {
+    transform: translateY(-5px) scale(1.03);
+}
+
+
+/* =========================
+   Product Badges
+========================= */
+
+.product-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 5px 11px;
+    border-radius: 20px;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+.new-badge {
+    background-color: #f15b45;
+}
+
+.hot-badge {
+    background-color: #f15b45;
+}
+
+
+/* =========================
+   Category Badge
+========================= */
+
+.category-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #ffffff;
+    color: #222222;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    z-index: 2;
+}
+
+
+/* =========================
+   Product Info
+========================= */
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-info h3 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #171717;
+    margin-bottom: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* =========================
+   Rating & Price
+========================= */
+
+.product-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+.rating {
+    font-size: 9px;
+    color: #888888;
+    white-space: nowrap;
+}
+
+.rating i {
+    color: #e6ae35;
+    font-size: 9px;
+    margin-right: 3px;
+}
+
+.price {
+    font-size: 14px;
+    font-weight: 800;
+    color: #171717;
+    white-space: nowrap;
+}
+
+
+/* =========================
+   Product Buttons
+========================= */
+
+.product-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.product-buttons button {
+    height: 38px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Add To Cart Button */
+
+.cart-btn {
+    flex: 1;
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #e6e6e6;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+}
+
+.cart-btn:hover {
+    border-color: #171717;
+    background-color: #f8f8f8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+/* View Button */
+
+.view-btn {
+    flex: 1;
+    background-color: #171717;
+    color: #ffffff;
+    border: 1px solid #171717;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.view-btn:hover {
+    background-color: #f15b45;
+    border-color: #f15b45;
+    box-shadow: 0 4px 12px rgba(241, 91, 69, 0.25);
+}
+
+
+/* =========================
+   Responsive Design
+========================= */
+
+/* Tablets */
+
+@media (max-width: 992px) {
+
+    .product-card {
+        width: calc((100% - 40px) / 3);
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+}
+
+
+/* Small Tablets */
+
+@media (max-width: 768px) {
+
+    .featured-section {
+        padding: 40px 20px;
+    }
+
+    .featured-header {
+        margin-bottom: 25px;
+    }
+
+    .header-content h2 {
+        font-size: 24px;
+    }
+
+    .product-card {
+        width: calc((100% - 20px) / 2);
+    }
+
+    .product-image {
+        height: 220px;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .featured-section {
+        padding: 30px 15px;
+    }
+
+    .featured-header {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .header-content h2 {
+        font-size: 20px;
+    }
+
+    .header-content p {
+        font-size: 10px;
+    }
+
+    .view-all {
+        font-size: 10px;
+        white-space: nowrap;
+        margin-top: 7px;
+    }
+
+    .products-container {
+        gap: 25px 12px;
+    }
+
+    .product-card {
+        width: calc((100% - 12px) / 2);
+    }
+
+    .product-image {
+        height: 160px;
+        border-radius: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 11px;
+    }
+
+    .rating {
+        font-size: 8px;
+    }
+
+    .price {
+        font-size: 12px;
+    }
+
+    .product-buttons {
+        gap: 5px;
+    }
+
+    .product-buttons button {
+        height: 34px;
+        font-size: 9px;
+    }
+
+}
+
+
+/* Very Small Mobile */
+
+@media (max-width: 350px) {
+
+    .product-image {
+        height: 130px;
+    }
+
+    .product-badge,
+    .category-badge {
+        font-size: 8px;
+        padding: 4px 7px;
+    }
+
+    .product-details {
+        flex-wrap: wrap;
+    }
+
+}
